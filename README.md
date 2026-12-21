@@ -42,7 +42,6 @@ A top-down tank game I am building (kinda abandoned for now, sed) using Godot.
 
 ## A Little More About Me
 
-- Former Chairperson of the MVPS KBTCOE ACM Student Chapter.
 - Contributed to the Godot Engine documentation ([PR #10173](https://github.com/godotengine/godot-docs/pull/10173)).
 - Enjoy organizing technical events, experimenting with game engines, and learning new technologies.
 
