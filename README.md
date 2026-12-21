@@ -1,17 +1,51 @@
-<h1 align="center">Hi 👋, I'm Kushal Shankhapal</h1>
-<h3 align="center">A passionate Web and Game developer</h3>
+# Hey, I'm Kushal
 
-- 🔭 I’m currently working on [Visualize-IT](https://github.com/Kushal-Shankhapal/VisualizeIT_NextJS)
+### Web Developer | Game Development Enthusiast
 
-- 🌱 I’m currently learning **Game and Web Programming / Design, Godot Game Engine, Blender**
+I enjoy building web applications and interactive experiences, experimenting with game mechanics, and understanding how things work under the hood.
 
-- 💬 Ask me about **[Godot](https://godotengine.org/)**
+I'm particularly interested in web technologies, game development, and open-source software. I also spend a fair amount of time reading documentation, playing and making games, and exploring tools beyond just the basics.
 
-- 📃 My [Resume](https://github.com/Kushal-Shankhapal/Kushal_Shankhapal_Resume/blob/main/Kushal_Shankhapal_Resume.pdf)
+## Featured Projects
 
-- 📫 How to reach me **Email: kushal.shankhapal.work@gmail.com**
+### [VisualizeIT](https://visualize-it.tech/)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/kushal-shankhapal-20054b217/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/kushal-shankhapal-20054b217" height="30" width="40" /></a>
-</p>
+An interactive learning platform that makes engineering concepts easier to understand through visual simulations and hands-on learning.
+
+- 17 interactive simulations covering subjects such as Data Structures, Operating Systems, DBMS, Computer Graphics, and Theory of Computation.
+- Quizzes, bookmarks, and student progress tracking.
+- AI-powered doubt assistance.
+- Incorporates the campus exploration and learning-resource concept originally developed as Campus Connect.
+
+[Live Website](https://visualize-it.tech/) · [Source Code](https://github.com/Kushal-Shankhapal/VisualizeIT_NextJS) · [Campus Connect Prototype](https://campusconnectpbl.github.io/CampusConnect2/)
+
+### [TopDownTankGame](https://github.com/Kushal-Shankhapal/TopDownTankGame)
+
+A top-down tank game I am building (kinda abandoned for now, sed) using Godot.
+
+[Repository and Gameplay Video] (https://github.com/Kushal-Shankhapal/TopDownTankGame)
+
+## Technologies
+
+- **Languages:** JavaScript, TypeScript, Python, GDScript
+- **Web:** React, Next.js, HTML, CSS, Tailwind CSS
+- **Backend:** FastAPI, Node.js, PostgreSQL, Supabase
+- **Game Development:** Godot Engine, Blender
+- **Tools:** Git, GitHub, Docker, Figma
+
+## Currently Exploring
+
+- Web application architecture and backend development.
+- Game mechanics and 2D/3D workflows.
+- Open-source development and contributing to projects I use.
+- AI-assisted development workflows and context-efficient coding agents.
+
+## A Little More About Me
+
+- Former Chairperson of the MVPS KBTCOE ACM Student Chapter.
+- Contributed to the Godot Engine documentation ([PR #10173](https://github.com/godotengine/godot-docs/pull/10173)).
+- Enjoy organizing technical events, experimenting with game engines, and learning new technologies.
+
+## Find Me
+
+[LinkedIn](https://www.linkedin.com/in/kushal-shankhapal-20054b217/) · [GitHub](https://github.com/Kushal-Shankhapal) · [Resume](https://github.com/Kushal-Shankhapal/Kushal_Shankhapal_Resume/blob/main/Kushal_Shankhapal_Resume.pdf) · [Email](mailto:kushal.shankhapal.work@gmail.com)
