@@ -17,13 +17,15 @@ An interactive learning platform that makes engineering concepts easier to under
 - AI-powered doubt assistance.
 - Incorporates the campus exploration and learning-resource concept originally developed as Campus Connect.
 
-[Live Website](https://visualize-it.tech/) · [Source Code](https://github.com/Kushal-Shankhapal/VisualizeIT_NextJS) · [Campus Connect Prototype](https://campusconnectpbl.github.io/CampusConnect2/)
+[Live Website](https://visualize-it.tech/) · [Source Code](https://github.com/Kushal-Shankhapal/VisualizeIT_NextJS) · [Campus Explorer](https://visualize-it.tech/campus)
 
 ### [TopDownTankGame](https://github.com/Kushal-Shankhapal/TopDownTankGame)
 
 A top-down tank game I am building (kinda abandoned for now, sed) using Godot.
 
-[Repository and Gameplay Video] (https://github.com/Kushal-Shankhapal/TopDownTankGame)
+[Source Code](https://github.com/Kushal-Shankhapal/TopDownTankGame) · [Gameplay Recording (MP4)](https://github.com/Kushal-Shankhapal/TopDownTankGame/blob/main/ScreenRecords/Gameplay1.mp4)
+
+https://github.com/user-attachments/assets/a622741d-13b3-464e-a2ab-dafc94458ccb
 
 ## Technologies
 
